@@ -146,7 +146,7 @@ def query_openai(original_prompt: str, local_result: str, api_key: str, model: s
 
 Initial response from local model: {local_result}
 
-Please review the above and provide a refined, improved, and more detailed answer to the original question. Use the initial response as context but enhance it with better insights, clarity, and completeness."""
+Improve the originality and creativity of this idea. Add at least one new concept not already mentioned."""
 
     try:
         client = OpenAI(api_key=api_key)
